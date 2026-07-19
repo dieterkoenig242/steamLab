@@ -1,0 +1,16 @@
+; Engine configuration file.
+; Godot 4.x project — Blank pod-style vape device template.
+
+config_version=5
+
+[application]
+
+config/name="SteamLab — Blank Vape Template"
+config/description="Procedural, fully unbranded pod-vape device model, ready for any design in Godot."
+run/main_scene="res://scenes/main.tscn"
+config/features=PackedStringArray("4.2", "Forward Plus")
+
+[rendering]
+
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=3
+anti_aliasing/quality/msaa_3d=2
